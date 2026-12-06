@@ -12,7 +12,7 @@
  <text x="590" y="31" text-anchor="middle" font-family="monospace" font-size="13" fill="#a9b7ca">a3m-ed@github: ~/profile — ./about.sh</text>
  <text x="36" y="76" font-family="monospace" font-size="11" letter-spacing="3" fill="#64748b">PROFILE / VISUAL.IDENTITY</text>
  <rect x="31" y="83" width="380" height="465" rx="14" fill="none" stroke="#06b6d4" stroke-width="1.5"/>
- <g clip-path="url(#avatar)"><image x="36" y="88" width="370" height="455" preserveAspectRatio="xMidYMid slice" href="https://avatars.githubusercontent.com/u/241385137?v=4"/></g>
+ <g clip-path="url(#avatar)"><image x="36" y="88" width="370" height="455" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,BASE64_PLACEHOLDER"/></g>
  <text x="445" y="92" font-family="monospace" font-size="13" fill="#34d399">$ whoami</text>
  <text x="445" y="130" font-family="monospace" font-size="25" font-weight="700" fill="#f8fafc">Ahmed Adel Al-Badanai</text>
  <text x="445" y="157" font-family="monospace" font-size="15" fill="#7dd3fc">@a3m-ed</text>
