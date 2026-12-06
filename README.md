@@ -43,15 +43,38 @@
 </div>
 
 
-<!-- ===== DYNAMIC REPOSITORIES LIST ===== -->
+<!-- ===== SELECTED PROJECTS ===== -->
 <div align="center">
-  <h3>⚡ Featured Repositories</h3>
-  
-  <a href="https://github.com/a3m-ed/a3m-ed" target="_blank">
+  <h3>🚀 Selected Projects</h3>
+  <p>Selected projects I have contributed to as part of ZETA Team.</p>
+  <a href="https://github.com/ZetaTeam1/LabManager" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api/pin/?username=a3m-ed&repo=a3m-ed&bg_color=0A101F&title_color=22D3EE&text_color=94A3B8&icon_color=A78BFA&hide_border=true&border_radius=10&cache_seconds=1800" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api/pin/?username=a3m-ed&repo=a3m-ed&bg_color=FFFFFF&title_color=0891B2&text_color=0F172A&icon_color=7C3AED&hide_border=true&border_radius=10&cache_seconds=1800" />
-      <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api/pin/?username=a3m-ed&repo=a3m-ed&bg_color=0A101F&title_color=22D3EE&text_color=94A3B8&icon_color=A78BFA&hide_border=true&border_radius=10&cache_seconds=1800" alt="Repository Card" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api/pin/?username=ZetaTeam1&repo=LabManager&bg_color=0A101F&title_color=22D3EE&text_color=94A3B8&icon_color=A78BFA&hide_border=true&border_radius=10" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api/pin/?username=ZetaTeam1&repo=LabManager&bg_color=FFFFFF&title_color=0891B2&text_color=0F172A&icon_color=7C3AED&hide_border=true&border_radius=10" />
+      <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api/pin/?username=ZetaTeam1&repo=LabManager&theme=tokyonight" alt="LabManager repository card" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/ZetaTeam1/AraCompiler" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api/pin/?username=ZetaTeam1&repo=AraCompiler&bg_color=0A101F&title_color=22D3EE&text_color=94A3B8&icon_color=A78BFA&hide_border=true&border_radius=10" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api/pin/?username=ZetaTeam1&repo=AraCompiler&bg_color=FFFFFF&title_color=0891B2&text_color=0F172A&icon_color=7C3AED&hide_border=true&border_radius=10" />
+      <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api/pin/?username=ZetaTeam1&repo=AraCompiler&theme=tokyonight" alt="AraCompiler repository card" />
+    </picture>
+  </a>
+  <a href="https://github.com/ZetaTeam1/Cipher-Ahmed" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api/pin/?username=ZetaTeam1&repo=Cipher-Ahmed&bg_color=0A101F&title_color=22D3EE&text_color=94A3B8&icon_color=A78BFA&hide_border=true&border_radius=10" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api/pin/?username=ZetaTeam1&repo=Cipher-Ahmed&bg_color=FFFFFF&title_color=0891B2&text_color=0F172A&icon_color=7C3AED&hide_border=true&border_radius=10" />
+      <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api/pin/?username=ZetaTeam1&repo=Cipher-Ahmed&theme=tokyonight" alt="Cipher-Ahmed repository card" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/ZetaTeam1/CanvasPro" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api/pin/?username=ZetaTeam1&repo=CanvasPro&bg_color=0A101F&title_color=22D3EE&text_color=94A3B8&icon_color=A78BFA&hide_border=true&border_radius=10" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api/pin/?username=ZetaTeam1&repo=CanvasPro&bg_color=FFFFFF&title_color=0891B2&text_color=0F172A&icon_color=7C3AED&hide_border=true&border_radius=10" />
+      <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api/pin/?username=ZetaTeam1&repo=CanvasPro&theme=tokyonight" alt="CanvasPro repository card" />
     </picture>
   </a>
 </div>
