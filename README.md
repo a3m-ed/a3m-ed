@@ -79,6 +79,15 @@
   </a>
 </div>
 
+<!-- ===== ORGANIZATIONS ===== -->
+<div align="center">
+  <h3>🏢 Organizations</h3>
+  <p>Organizations I am a member of and collaborate with.</p>
+  <a href="https://github.com/ZetaTeam1" target="_blank">
+    <img src="https://img.shields.io/badge/ZETA_Team-GitHub_Organization-0A101F?style=for-the-badge&logo=github&logoColor=22D3EE" alt="ZETA Team GitHub Organization" />
+  </a>
+</div>
+
 <!-- RECENT_REPOS:START -->
 <!-- RECENT_REPOS:END -->
 
