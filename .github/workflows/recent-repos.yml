@@ -15,5 +15,5 @@ jobs:
       - uses: readme-bot/recent-repos@v1.4.1
         with:
           gh_token: ${{ secrets.GITHUB_TOKEN }}
-          user: 'BMA2U'
+          user: 'a3m-ed'
           limit: 5
